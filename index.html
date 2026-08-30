@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jakesh Nandurkar — Operations Analyst → Data Engineer in Transition</title>
+<meta name="description" content="Jakesh Nandurkar — Operations & Data Analytics professional with 6+ years in logistics and brokerage operations, building SQL, Python and GCP data engineering skills. Google Cloud Data Engineer certification in progress.">
+<meta name="theme-color" content="#101A2B">
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Jakesh Nandurkar — Operations Analyst → Data Engineer in Transition">
+<meta property="og:description" content="6+ years in logistics & brokerage operations (UPS). Building toward Data Engineering with SQL, Python, GCP. MBA Finance. GCP Data Engineer cert in progress.">
+<meta property="og:url" content="https://jakesh530.github.io/portfolio/">
+<meta property="og:site_name" content="Jakesh Nandurkar — Portfolio">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jakesh Nandurkar — Operations Analyst → Data Engineer in Transition">
+<meta name="twitter:description" content="6+ years logistics & brokerage operations. Building SQL, Python, GCP data engineering skills. GCP cert in progress.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='14' fill='%23101A2B'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Georgia,serif' fill='%23F3F4F1' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#F3F4F1;
+    --panel:#FFFFFF;
+    --ink:#101A2B;
+    --ink-soft:#4B5A6B;
+    --ink-faint:#7C8794;
+    --line:#D7DAD3;
+    --stamp:#B23A2E;
+    --transit:#C98A2C;
+    --cleared:#2E6B4F;
+    --max:1100px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;}
+  }
+
+  h1,h2,h3,h4{
+    font-family:'Oswald',sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.02em;
+    margin:0;
+    color:var(--ink);
+  }
+  .mono{font-family:'IBM Plex Mono',monospace;}
+  a{color:inherit;}
+  img{max-width:100%;display:block;}
+
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 28px;}
+
+  ::selection{background:var(--stamp); color:#fff;}
+
+  a:focus-visible, button:focus-visible, .navlink:focus-visible{
+    outline:2px solid var(--stamp);
+    outline-offset:3px;
+  }
+
+  /* ---------- background texture ---------- */
+  .blueprint{
+    position:absolute; inset:0;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 42px 42px;
+    opacity:0.35;
+    pointer-events:none;
+  }
+
+  /* ---------- top nav ---------- */
+  header.site{
+    position:sticky; top:0; z-index:50;
+    background:rgba(243,244,241,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 28px; max-width:var(--max); margin:0 auto;
+  }
+  .nav .brand{
+    font-family:'Oswald',sans-serif; font-weight:600; letter-spacing:0.04em;
+    font-size:17px;
+  }
+  .nav .brand .file-no{
+    display:block; font-family:'IBM Plex Mono',monospace; font-size:10px;
+    color:var(--ink-faint); letter-spacing:0.08em; text-transform:none; font-weight:400;
+  }
+  .navlinks{display:flex; gap:26px; list-style:none; margin:0; padding:0;}
+  .navlinks a{
+    font-family:'IBM Plex Mono',monospace; font-size:12px; text-transform:uppercase;
+    letter-spacing:0.08em; text-decoration:none; color:var(--ink-soft);
+    padding-bottom:3px; border-bottom:2px solid transparent;
+  }
+  .navlinks a:hover{border-color:var(--stamp); color:var(--ink);}
+  .nav-toggle{display:none; background:none; border:1px solid var(--ink); border-radius:4px; padding:6px 10px; font-family:'IBM Plex Mono',monospace; font-size:12px;}
+
+  @media (max-width:760px){
+    .navlinks{
+      position:fixed; top:64px; left:0; right:0; bottom:0;
+      background:var(--bg); flex-direction:column; padding:24px 28px; gap:18px;
+      transform:translateX(100%); transition:transform .25s ease;
+    }
+    .navlinks.open{transform:translateX(0);}
+    .nav-toggle{display:block;}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;
+    padding:96px 0 84px;
+    overflow:hidden;
+    border-bottom:1px solid var(--line);
+  }
+  .hero-inner{position:relative; z-index:2;}
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.14em;
+    text-transform:uppercase; color:var(--ink-soft); display:flex; align-items:center; gap:10px;
+    margin-bottom:18px;
+  }
+  .eyebrow::before{content:""; width:9px; height:9px; background:var(--stamp); display:inline-block;}
+  .hero h1{
+    font-size:clamp(38px, 6.4vw, 74px);
+    line-height:0.98;
+    font-weight:700;
+    margin-bottom:18px;
+  }
+  .hero h1 span{color:var(--ink-soft); display:block; font-size:0.42em; font-weight:500; letter-spacing:0.03em; margin-top:14px;}
+  .hero-lede{
+    max-width:600px; font-size:17px; color:var(--ink-soft); margin:22px 0 34px;
+  }
+  .hero-meta{
+    display:flex; flex-wrap:wrap; gap:18px 28px; font-family:'IBM Plex Mono',monospace; font-size:13px; color:var(--ink-soft);
+    margin-bottom:34px;
+  }
+  .hero-meta a{text-decoration:none; border-bottom:1px solid var(--line);}
+  .hero-meta a:hover{border-color:var(--stamp); color:var(--stamp);}
+  .cta-row{display:flex; gap:14px; flex-wrap:wrap;}
+  .btn{
+    font-family:'IBM Plex Mono',monospace; font-size:13px; text-transform:uppercase; letter-spacing:0.06em;
+    text-decoration:none; padding:13px 22px; border:1px solid var(--ink); border-radius:2px;
+    transition:background .15s, color .15s;
+    display:inline-flex; align-items:center; gap:8px;
+  }
+  .btn.primary{background:var(--ink); color:var(--bg);}
+  .btn.primary:hover{background:var(--stamp); border-color:var(--stamp);}
+  .btn.ghost:hover{background:var(--ink); color:var(--bg);}
+
+  /* stamp badge */
+  .stamp-badge{
+    position:absolute; top:64px; right:6%;
+    width:168px; height:168px;
+    border:2.5px dashed var(--stamp);
+    border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    transform:rotate(-14deg);
+    color:var(--stamp);
+    font-family:'IBM Plex Mono',monospace;
+    text-align:center;
+    z-index:2;
+  }
+  .stamp-badge .txt{font-size:11px; line-height:1.35; letter-spacing:0.04em; text-transform:uppercase; font-weight:600;}
+  .stamp-badge .txt b{display:block; font-size:13px; margin:3px 0;}
+  @media (max-width:900px){ .stamp-badge{position:static; transform:rotate(-6deg); margin:28px 0 0; width:150px; height:150px;} }
+
+  /* ---------- sections generic ---------- */
+  section{padding:78px 0; border-bottom:1px solid var(--line);}
+  .section-head{margin-bottom:44px; max-width:640px;}
+  .section-head h2{font-size:clamp(26px,3.4vw,36px); margin-bottom:12px;}
+  .section-head p{color:var(--ink-soft); font-size:15.5px;}
+
+  /* target roles */
+  .roles-row{display:flex; flex-wrap:wrap; gap:12px;}
+  .role-chip{
+    font-family:'IBM Plex Mono',monospace; font-size:13px; text-transform:uppercase; letter-spacing:0.04em;
+    border:1px solid var(--ink); padding:10px 16px; border-radius:2px; background:var(--panel);
+  }
+
+  /* summary + domain grid */
+  .summary-grid{display:grid; grid-template-columns:1.3fr 1fr; gap:48px;}
+  @media (max-width:800px){.summary-grid{grid-template-columns:1fr;}}
+  .summary-grid p{color:var(--ink-soft); margin-bottom:16px;}
+  .fact-panel{
+    background:var(--panel); border:1px solid var(--line); padding:26px;
+  }
+  .fact-panel .field{
+    display:flex; justify-content:space-between; gap:14px; padding:12px 0; border-bottom:1px dashed var(--line);
+    font-family:'IBM Plex Mono',monospace; font-size:12.5px;
+  }
+  .fact-panel .field:last-child{border-bottom:none;}
+  .fact-panel .field .k{color:var(--ink-faint); text-transform:uppercase; letter-spacing:0.06em;}
+  .fact-panel .field .v{font-weight:600; text-align:right;}
+
+  /* highlights */
+  .stats-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line); border:1px solid var(--line);}
+  @media (max-width:760px){.stats-grid{grid-template-columns:repeat(2,1fr);}}
+  .stat{background:var(--panel); padding:30px 22px;}
+  .stat .num{font-family:'Oswald',sans-serif; font-size:38px; font-weight:700; color:var(--stamp);}
+  .stat .label{font-family:'IBM Plex Mono',monospace; font-size:11.5px; text-transform:uppercase; letter-spacing:0.05em; color:var(--ink-soft); margin-top:6px;}
+
+  /* projects */
+  .project-card{
+    background:var(--panel); border:1px solid var(--line); padding:32px; margin-bottom:24px;
+    display:grid; grid-template-columns:1fr auto; gap:20px; align-items:start;
+  }
+  @media (max-width:700px){.project-card{grid-template-columns:1fr;}}
+  .project-card .tag{
+    font-family:'IBM Plex Mono',monospace; font-size:11px; text-transform:uppercase; letter-spacing:0.08em;
+    color:var(--cleared); border:1px solid var(--cleared); display:inline-block; padding:3px 8px; margin-bottom:12px;
+  }
+  .project-card h3{font-size:21px; margin-bottom:10px;}
+  .project-card .desc{color:var(--ink-soft); font-size:15px; margin-bottom:14px;}
+  .stack-row{display:flex; flex-wrap:wrap; gap:8px;}
+  .stack-row span{
+    font-family:'IBM Plex Mono',monospace; font-size:11.5px; background:var(--bg); border:1px solid var(--line);
+    padding:5px 10px;
+  }
+  .project-card .view{
+    font-family:'IBM Plex Mono',monospace; font-size:12.5px; text-decoration:none; white-space:nowrap;
+    border-bottom:2px solid var(--stamp); padding-bottom:2px;
+  }
+
+  /* impact / domain quads */
+  .impact-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line); border:1px solid var(--line);}
+  @media (max-width:900px){.impact-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.impact-grid{grid-template-columns:1fr;}}
+  .impact-card{background:var(--panel); padding:28px 24px;}
+  .impact-card h4{font-size:15px; margin-bottom:12px; display:flex; align-items:center; gap:8px;}
+  .impact-card h4 .dot{width:8px; height:8px; background:var(--stamp); display:inline-block; border-radius:50%;}
+  .impact-card ul{margin:0; padding-left:18px; color:var(--ink-soft); font-size:14px;}
+  .impact-card li{margin-bottom:6px;}
+
+  /* skills */
+  .skills-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+  @media (max-width:800px){.skills-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.skills-grid{grid-template-columns:1fr;}}
+  .skill-cat{background:var(--panel); border:1px solid var(--line); padding:22px;}
+  .skill-cat h4{font-size:13px; letter-spacing:0.08em; margin-bottom:14px; color:var(--stamp);}
+  .skill-cat .chips{display:flex; flex-wrap:wrap; gap:7px;}
+  .skill-cat .chips span{
+    font-family:'IBM Plex Mono',monospace; font-size:11.5px; background:var(--bg); border:1px solid var(--line); padding:4px 9px;
+  }
+
+  /* certifications */
+  .cert-list{display:flex; flex-direction:column; gap:1px; background:var(--line); border:1px solid var(--line);}
+  .cert-row{
+    background:var(--panel); padding:18px 24px; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap;
+  }
+  .cert-row .name{font-weight:600; font-size:15px;}
+  .cert-row .org{font-size:13px; color:var(--ink-soft);}
+  .cert-status{
+    font-family:'IBM Plex Mono',monospace; font-size:11px; text-transform:uppercase; letter-spacing:0.06em;
+    padding:4px 10px; border-radius:2px; white-space:nowrap;
+  }
+  .cert-status.cleared{color:var(--cleared); border:1px solid var(--cleared);}
+  .cert-status.transit{color:var(--transit); border:1px solid var(--transit);}
+
+  /* experience timeline */
+  .timeline{border-left:2px solid var(--line); margin-left:6px; padding-left:32px;}
+  .tl-item{position:relative; padding-bottom:52px;}
+  .tl-item:last-child{padding-bottom:0;}
+  .tl-item::before{
+    content:""; position:absolute; left:-38px; top:4px; width:12px; height:12px; border-radius:50%;
+    background:var(--panel); border:3px solid var(--stamp);
+  }
+  .tl-item .role{font-size:20px; margin-bottom:4px;}
+  .tl-item .org{font-family:'IBM Plex Mono',monospace; font-size:13px; color:var(--ink-soft); margin-bottom:16px;}
+  .tl-item ul{margin:0; padding-left:20px; color:var(--ink-soft); font-size:14.5px;}
+  .tl-item li{margin-bottom:8px;}
+
+  /* education */
+  .edu-grid{display:grid; grid-template-columns:1fr 1fr; gap:24px;}
+  @media (max-width:700px){.edu-grid{grid-template-columns:1fr;}}
+  .edu-card{background:var(--panel); border:1px solid var(--line); padding:26px;}
+  .edu-card .deg{font-size:17px; font-weight:600; margin-bottom:6px;}
+  .edu-card .school{font-size:14px; color:var(--ink-soft);}
+  .edu-card .yr{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--ink-faint); margin-top:10px;}
+
+  /* route / learning journey */
+  .route{
+    display:flex; align-items:flex-start; gap:0; overflow-x:auto; padding:20px 0 8px;
+    scrollbar-width:thin;
+  }
+  .route-stop{
+    flex:1; min-width:150px; position:relative; text-align:center; padding:0 8px;
+  }
+  .route-stop .track{
+    position:relative; height:4px; background:var(--line); margin-bottom:18px;
+  }
+  .route-stop:first-child .track::before{content:none;}
+  .route-stop .track::after{
+    content:""; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
+    width:22px; height:22px; border-radius:50%; background:var(--panel); border:3px solid var(--cleared);
+  }
+  .route-stop.transit .track::after{border-color:var(--transit);}
+  .route-stop .track::before{
+    content:""; position:absolute; left:-50%; right:50%; top:50%; height:3px; background:var(--cleared); transform:translateY(-50%);
+  }
+  .route-stop.transit .track::before{background:repeating-linear-gradient(90deg, var(--transit) 0 8px, transparent 8px 14px);}
+  .route-stop h5{font-family:'Oswald',sans-serif; font-size:15px; text-transform:uppercase; margin-bottom:6px;}
+  .route-stop p{font-size:12.5px; color:var(--ink-soft); margin:0;}
+  .route-stop .tag{
+    display:inline-block; margin-top:8px; font-family:'IBM Plex Mono',monospace; font-size:10px; text-transform:uppercase;
+    padding:3px 7px; letter-spacing:0.05em;
+  }
+  .route-stop .tag.cleared{color:var(--cleared); border:1px solid var(--cleared);}
+  .route-stop .tag.transit{color:var(--transit); border:1px solid var(--transit);}
+
+  /* contact */
+  .contact-section{text-align:center; border-bottom:none;}
+  .contact-section h2{font-size:clamp(30px,5vw,50px); margin-bottom:18px;}
+  .contact-section p{color:var(--ink-soft); max-width:480px; margin:0 auto 32px;}
+  .contact-links{display:flex; justify-content:center; flex-wrap:wrap; gap:16px;}
+
+  footer{
+    padding:28px 0; text-align:center; font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--ink-faint);
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <nav class="nav">
+    <div class="brand">JAKESH NANDURKAR<span class="file-no">FILE NO. 411036-JN</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navlinks">MENU</button>
+    <ul class="navlinks" id="navlinks">
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#roles">Roles</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#impact">Impact</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="blueprint"></div>
+  <div class="wrap hero-inner">
+    <div class="eyebrow mono">Operations &amp; Data Analytics Professional</div>
+    <h1>Jakesh Nandurkar<span>6+ years in logistics &amp; brokerage operations — now building toward Data Engineering</span></h1>
+    <p class="hero-lede">I run high-volume UK brokerage operations at UPS Logistics, hitting KPI targets on quality and throughput every year. Alongside that, I've built hands-on SQL, Python, and Google Cloud data engineering skills — backed by an MBA in Finance — to move into data-focused roles.</p>
+    <div class="hero-meta mono">
+      <span>📍 Pune, Maharashtra 411036</span>
+      <a href="mailto:jakesh.nan@gmail.com">✉ jakesh.nan@gmail.com</a>
+      <a href="tel:+917798350205">📞 +91-7798350205</a>
+      <a href="https://linkedin.com/in/jakesh-nandurkar-b28772188" target="_blank" rel="noopener">🔗 LinkedIn</a>
+      <a href="https://github.com/Jakesh530" target="_blank" rel="noopener">🐙 GitHub</a>
+    </div>
+    <div class="cta-row">
+      <a class="btn primary" href="#projects">View Projects</a>
+      <a class="btn ghost" href="https://github.com/Jakesh530" target="_blank" rel="noopener">Explore GitHub</a>
+      <a class="btn ghost" href="assets/Jakesh_Nandurkar_Resume.pdf" download>Download Resume</a>
+    </div>
+  </div>
+  <div class="stamp-badge">
+    <div class="txt">Target Role<b>Data Engineer<br>(GCP Track)</b>Cert In Progress</div>
+  </div>
+</section>
+
+<section id="summary">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow mono">Summary</div>
+      <h2>Operations depth, technical upskilling</h2>
+    </div>
+    <div class="summary-grid">
+      <div>
+        <p>I've spent 6+ years inside UPS's UK brokerage operation, coordinating import/export shipments across air, sea and road, preparing customs documentation, and consistently beating throughput benchmarks — 9.5 shipments-per-hour against an 8.5 target — while holding the line on quality.</p>
+        <p>That operational base is what I'm now building on. I've taught myself SQL and Python for data cleaning, transformation and reporting, applied Excel at an advanced level (Power Query, Power Pivot, VBA) to real datasets, and I'm working through Google Cloud's Data Engineer track to formalize cloud data pipeline skills. My MBA in Finance gives me a head start reading cost, KPI and budget data — the kind of financial context most data engineers have to learn on the job.</p>
+        <p>I'm now looking to move into Data Engineering / Data Analytics roles where that combination — real operational domain knowledge plus a self-driven technical skill set — is an asset rather than a gap to explain away.</p>
+      </div>
+      <div class="fact-panel mono">
+        <div class="field"><span class="k">Experience</span><span class="v">6+ yrs</span></div>
+        <div class="field"><span class="k">Current role</span><span class="v">UK Brokerage Coordinator, UPS</span></div>
+        <div class="field"><span class="k">Education</span><span class="v">MBA — Finance</span></div>
+        <div class="field"><span class="k">Core stack</span><span class="v">SQL · Python · Excel</span></div>
+        <div class="field"><span class="k">Cloud track</span><span class="v">GCP — In Progress</span></div>
+        <div class="field"><span class="k">Location</span><span class="v">Pune, India</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="roles">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow mono">Target Roles</div>
+      <h2>What I'm aiming for next</h2>
+      <p>Roles where operational rigor and data analysis meet — not a lateral move, a deliberate one.</p>
+    </div>
+    <div class="roles-row">
+      <span class="role-chip">Data Analyst</span>
+      <span class="role-chip">Junior Data Engineer</span>
+      <span class="role-chip">GCP Data Engineer (Associate)</span>
+      <span class="role-chip">Business / Operations Analyst</span>
+      <span class="role-chip">Reporting &amp; Analytics Analyst</span>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow mono">Featured Projects</div>
+      <h2>Applied SQL &amp; Excel work</h2>
+      <p>Personal analytics projects built to practice the tools I use for data cleaning, transformation and reporting.</p>
+    </div>
+
+    <div class="project-card">
+      <div>
+        <span class="tag">Personal Project · Excel</span>
+        <h3>Vrinda Store Sales Analysis &amp; Dashboard</h3>
+        <p class="desc">An end-to-end interactive sales dashboard built entirely in Advanced Excel. Cleaned and transformed raw sales data, then modeled it with Power Query and Power Pivot to surface retail performance trends through pivot tables and charts.</p>
+        <div class="stack-row">
+          <span>Power Query</span><span>Power Pivot</span><span>Pivot Tables</span><span>Data Cleaning</span><span>Dashboarding</span>
+        </div>
+      </div>
+      <a class="view mono" href="https://github.com/Jakesh530/Excel_Vrinda_Store_Analysis" target="_blank" rel="noopener">View Repo →</a>
+    </div>
+
+    <div class="project-card">
+      <div>
+        <span class="tag">Personal Project · SQL</span>
+        <h3>Pizza Hut Sales Analysis Using SQL</h3>
+        <p class="desc">Queried a dataset of 1,000+ orders and $817K+ in revenue using MySQL. Used joins, CTEs, window functions and exploratory data analysis to identify order trends, top-performing products and revenue patterns.</p>
+        <div class="stack-row">
+          <span>MySQL</span><span>Joins</span><span>CTEs</span><span>Window Functions</span><span>EDA</span>
+        </div>
+      </div>
+      <a class="view mono" href="https://github.com/Jakesh530/Pizza-Hut-Sales-Analysis-Using-SQL" target="_blank" rel="noopener">View Repo →</a>
+    </div>
+
+    <p class="mono" style="font-size:13px; color:var(--ink-faint);">More projects in progress as part of the GCP Data Engineer track — check back, or see <a href="https://github.com/Jakesh530" target="_blank" rel="noopener" style="border-bottom:1px solid var(--line);">github.com/Jakesh530</a> for the latest.</p>
+  </div>
+</section>
+
+<section id="impact">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow mono">Technical Impact</div>
+      <h2>Where each skill area fits</h2>
+    </div>
+    <div class="impact-grid">
+      <div class="impact-card">
+        <h4><span class="dot"></span>Data Engineering</h4>
+        <ul>
+          <li>Data pipeline &amp; ETL concepts</li>
+          <li>Data cleaning &amp; transformation</li>
+          <li>Structured data management</li>
+          <li>Query optimization (SQL)</li>
+        </ul>
+      </div>
+      <div class="impact-card">
+        <h4><span class="dot"></span>Google Cloud</h4>
+        <ul>
+          <li>GCP data engineering fundamentals</li>
+          <li>Cloud Data Engineer cert (in progress, Percipio / UPS University)</li>
+        </ul>
+      </div>
+      <div class="impact-card">
+        <h4><span class="dot"></span>Analytics</h4>
+        <ul>
+          <li>SQL-based EDA &amp; reporting</li>
+          <li>Advanced Excel: Power Query, Power Pivot, VBA</li>
+          <li>KPI &amp; budget tracking</li>
+          <li>Cost-per-contact / admin cost-per-hour analysis</li>
+        </ul>
+      </div>
+      <div class="impact-card">
+        <h4><span class="dot"></span>Business Domain</h4>
+        <ul>
+          <li>Logistics &amp; customs operations (6+ yrs)</li>
+          <li>Financial analysis — MBA Finance applied</li>
+          <li>Workforce &amp; peak-volume planning</li>
+          <li>SOPs, audits &amp; escalation management</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="highlights">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow mono">Career Highlights</div>
+      <h2>By the numbers</h2>
+    </div>
+    <div class="stats-grid">
+      <div class="stat"><div class="num">6+</div><div class="label">Years professional experience</div></div>
+      <div class="stat"><div class="num">9.5</div><div class="label">SPH vs. 8.5 SPH target benchmark</div></div>
+      <div class="stat"><div class="num">2</div><div class="label">Applied SQL &amp; Excel projects</div></div>
+      <div class="stat"><div class="num">1</div><div class="label">GCP certification in progress</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow mono">Technical Skills</div>
+      <h2>Tools I work with</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-cat">
+        <h4 class="mono">SQL</h4>
+        <div class="chips"><span>MySQL</span><span>PostgreSQL</span><span>SQL Server</span><span>Joins</span><span>Subqueries</span><span>CTEs</span><span>Window Functions</span><span>Query Optimization</span></div>
+      </div>
+      <div class="skill-cat">
+        <h4 class="mono">Python</h4>
+        <div class="chips"><span>Pandas</span><span>NumPy</span><span>Data Cleaning</span><span>Automation</span><span>CSV / Excel Processing</span><span>KPI Analysis</span></div>
+      </div>
+      <div class="skill-cat">
+        <h4 class="mono">Excel</h4>
+        <div class="chips"><span>Power Query</span><span>Power Pivot</span><span>VBA Macros</span><span>Pivot Tables</span><span>VLOOKUP/HLOOKUP</span><span>Data Visualization</span></div>
+      </div>
+      <div class="skill-cat">
+        <h4 class="mono">Google Cloud</h4>
+        <div class="chips"><span>GCP Fundamentals</span><span>Data Engineering Concepts</span><span>ETL Processes</span></div>
+      </div>
+      <div class="skill-cat">
+        <h4 class="mono">Machine Learning (Foundational)</h4>
+        <div class="chips"><span>Supervised / Unsupervised Concepts</span><span>Predictive Modeling Basics</span><span>Model Evaluation</span><span>Scikit-learn</span></div>
+      </div>
+      <div class="skill-cat">
+        <h4 class="mono">Business &amp; Operations</h4>
+        <div class="chips"><span>SOP Preparation</span><span>Audit &amp; Compliance</span><span>Escalation Mgmt</span><span>Workforce Planning</span><span>Peak Planning</span><span>Stakeholder Mgmt</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow mono">Certifications</div>
+      <h2>Clearance status</h2>
+    </div>
+    <div class="cert-list">
+      <div class="cert-row">
+        <div><div class="name">Introduction to Data Science</div><div class="org">Cisco · 2024</div></div>
+        <span class="cert-status cleared">Cleared</span>
+      </div>
+      <div class="cert-row">
+        <div><div class="name">Google Cloud Professional Data Engineer</div><div class="org">Percipio / UPS University</div></div>
+        <span class="cert-status transit">In Transit</span>
+      </div>
+      <div class="cert-row">
+        <div><div class="name">Allstate Insurance Domain Academy</div><div class="org">Allstate Solutions · 2018</div></div>
+        <span class="cert-status cleared">Cleared</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow mono">Professional Experience</div>
+      <h2>Route so far</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="role">UK Brokerage Coordinator</div>
+        <div class="org mono">UPS Logistics Pvt. Ltd. · Pune, India · Sep 2020 – Present</div>
+        <ul>
+          <li>Consistently achieved 9.5 SPH against an 8.5 SPH target, meeting quality standards across all KPI metrics year-on-year.</li>
+          <li>Coordinated import/export shipments across air, sea and road; prepared and verified Bills of Lading, Commercial Invoices, Packing Lists and Certificates of Origin.</li>
+          <li>Maintained UK customs compliance — HS codes, duties and trade regulations — for smooth clearance.</li>
+          <li>Calculated insurance and excise duties for accurate submission to customs.</li>
+          <li>Handled peak-season month-end and year-end backlogs with 100% target achievement.</li>
+          <li>Ran weekly error analysis, performance reviews and coaching sessions.</li>
+          <li>Point of contact for delayed, damaged or lost shipment escalations, resolving with minimal SLA impact.</li>
+          <li>Authored and maintained SOPs for process standardization and audit readiness.</li>
+          <li>Joined weekly onshore calls with UK counterparts for workflow alignment.</li>
+        </ul>
+      </div>
+      <div class="tl-item">
+        <div class="role">Associate – A1 (Operations)</div>
+        <div class="org mono">Allstate Solutions Pvt. Ltd. · Pune, India · May 2017 – Sep 2020</div>
+        <ul>
+          <li>Processed Auto Claims – Subrogation Profiles for US stakeholders across Demands, Arbitration and Coverage Denial phases.</li>
+          <li>Worked with NextGen components and the Arbitration application to support claims resolution.</li>
+          <li>Prioritized work-queue tasks by urgency, consistently managing TAT for assigned claims.</li>
+          <li>Maintained high accuracy while handling multiple coverage phases simultaneously.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow mono">Education</div>
+      <h2>Academic background</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card">
+        <div class="deg">Master of Business Administration — Finance</div>
+        <div class="school">YCMOU University, Nashik, Maharashtra</div>
+        <div class="yr mono">2023</div>
+      </div>
+      <div class="edu-card">
+        <div class="deg">Bachelor of Arts — Economics</div>
+        <div class="school">Rashtrasant Tukdoji Maharaj Nagpur University, Nagpur, Maharashtra</div>
+        <div class="yr mono">2016</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow mono">Learning Journey</div>
+      <h2>Building toward Data Engineering, deliberately</h2>
+      <p>Skills picked up in order, on top of a logistics operations base — not a sudden pivot.</p>
+    </div>
+    <div class="route">
+      <div class="route-stop">
+        <div class="track"></div>
+        <h5>Operations</h5>
+        <p>Logistics &amp; brokerage, 6+ yrs</p>
+        <span class="tag cleared">Cleared</span>
+      </div>
+      <div class="route-stop">
+        <div class="track"></div>
+        <h5>Excel</h5>
+        <p>Power Query, Power Pivot, VBA</p>
+        <span class="tag cleared">Cleared</span>
+      </div>
+      <div class="route-stop">
+        <div class="track"></div>
+        <h5>SQL</h5>
+        <p>Joins, CTEs, window functions</p>
+        <span class="tag cleared">Cleared</span>
+      </div>
+      <div class="route-stop">
+        <div class="track"></div>
+        <h5>Python</h5>
+        <p>Pandas, NumPy, automation</p>
+        <span class="tag cleared">Cleared</span>
+      </div>
+      <div class="route-stop transit">
+        <div class="track"></div>
+        <h5>GCP</h5>
+        <p>Data Engineer certification</p>
+        <span class="tag transit">In Transit</span>
+      </div>
+      <div class="route-stop transit">
+        <div class="track"></div>
+        <h5>Data Engineering</h5>
+        <p>Target role</p>
+        <span class="tag transit">Destination</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="wrap">
+    <div class="eyebrow mono" style="justify-content:center;">Contact</div>
+    <h2>Let's talk data.</h2>
+    <p>Open to Data Analyst, Data Engineer and Operations Analytics roles. Based in Pune, open to remote.</p>
+    <div class="contact-links">
+      <a class="btn ghost" href="mailto:jakesh.nan@gmail.com">✉ Email</a>
+      <a class="btn ghost" href="https://linkedin.com/in/jakesh-nandurkar-b28772188" target="_blank" rel="noopener">🔗 LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/Jakesh530" target="_blank" rel="noopener">🐙 GitHub</a>
+      <a class="btn ghost" href="tel:+917798350205">📞 Call</a>
+    </div>
+  </div>
+</section>
+
+<footer class="mono">
+  Built from a resume-verified source of truth — no unlisted skills, projects or experience. Last updated August 2026.
+</footer>
+
+<script>
+  const toggle = document.getElementById('navToggle');
+  const navlinks = document.getElementById('navlinks');
+  toggle.addEventListener('click', () => {
+    const open = navlinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navlinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navlinks.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }));
+</script>
+
+</body>
+</html>
